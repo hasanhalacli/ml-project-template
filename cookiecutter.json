@@ -1,0 +1,13 @@
+{
+    "project_name": "My ML Project",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
+    "project_description": "A machine learning project",
+    "author_name": "Your Name",
+    "author_email": "your.email@example.com",
+    "python_version": "3.10",
+    "use_docker": ["yes", "no"],
+    "use_github_actions": ["yes", "no"],
+    "ml_framework": ["pytorch", "tensorflow", "sklearn"],
+    "include_fastapi": ["yes", "no"],
+    "license": ["MIT", "Apache-2.0", "BSD-3-Clause", "proprietary"]
+}
