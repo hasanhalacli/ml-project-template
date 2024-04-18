@@ -1,0 +1,39 @@
+# {{ cookiecutter.project_name }} Configuration
+
+seed: 42
+device: auto  # auto, cpu, cuda, cuda:0
+
+data:
+  train_path: data/train
+  val_path: data/val
+  test_path: data/test
+  batch_size: 32
+  num_workers: 4
+  pin_memory: true
+
+model:
+  name: mlp
+  hidden_size: 256
+  num_layers: 2
+  dropout: 0.1
+
+training:
+  epochs: 10
+  learning_rate: 0.001
+  weight_decay: 0.01
+  gradient_clip: 1.0
+  accumulation_steps: 1
+  use_amp: true
+  early_stopping_patience: 5
+  checkpoint_dir: checkpoints
+  log_interval: 100
+  eval_interval: 1
+
+optimizer:
+  type: adamw
+  betas: [0.9, 0.999]
+  eps: 0.00000001
+
+scheduler:
+  type: cosine
+  warmup_steps: 100
